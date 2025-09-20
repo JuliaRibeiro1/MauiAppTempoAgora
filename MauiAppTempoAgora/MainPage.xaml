@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppTempoAgora.MainPage"
+             BackgroundColor="AliceBlue">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Entry x:Name="txt_cidade" />
+            <Button Text="Buscar" Clicked="Button_Clicked"  BackgroundColor="#80ADD8E6" TextColor="Black"/>
+
+            <Label x:Name="lbl_res" FontSize="14" TextColor="Red"  />
+
+            <VerticalStackLayout Spacing="10" HorizontalOptions="Center" >
+                <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <HorizontalStackLayout Spacing="5" VerticalOptions="Center">
+                        <Image Source="uparrow.png" WidthRequest="24" HeightRequest="24" x:Name="img_temp_max" IsVisible="False"/>
+                        <Label x:Name="lbl_temp_max" FontSize="24" TextColor="Red" HorizontalTextAlignment="Center"/>
+                    </HorizontalStackLayout>
+
+  
+                    <HorizontalStackLayout Spacing="5" VerticalOptions="Center">
+                        <Image Source="downarrow.png" WidthRequest="24" HeightRequest="24" x:Name="img_temp_min" IsVisible="False"/>
+                        <Label x:Name="lbl_temp_min" FontSize="24" TextColor="Blue" HorizontalTextAlignment="Center"/>
+                    </HorizontalStackLayout>
+                </HorizontalStackLayout>
+
+                <Label x:Name="lbl_description" FontSize="16" HorizontalTextAlignment="Center"/>
+                <Label x:Name="lbl_lat_lon" FontSize="16" HorizontalTextAlignment="Center"/>
+                <Label x:Name="lbl_sun" FontSize="16" HorizontalTextAlignment="Center"/>
+                <Label x:Name="lbl_wind_visibility" FontSize="16" HorizontalTextAlignment="Center"/>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
